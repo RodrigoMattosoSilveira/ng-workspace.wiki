@@ -35,6 +35,7 @@ Create the `Github_Token` `repository variable` and paste the saved `GitHub Pers
 ![Travis Repositores](https://github.com/RodrigoMattosoSilveira/ng-workspace/blob/master/projects/living-style-guide/src/assets/travis-github-access.png)
 
 ## Build the .`travis.yml` file (**SHA**: [**4de5ce2c**](https://github.com/RodrigoMattosoSilveira/ng-workspace/commit/4de5ce2c1cbe2773c1f507cff9dfd2dc7fecafe2))
+The provided SHA is the last of a series needed to get it to work!:
 ````yml
 language: node_js
 node_js:
