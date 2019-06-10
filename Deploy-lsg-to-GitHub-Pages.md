@@ -19,7 +19,20 @@ This creates the `gh-pages` `orphan branch`, used by GitHub to retrieve the cont
 
 ## Enable TravisCI to commit to the repository
 ### Create a GitHub personal access token
-It is used to enable the build engine, Travis-CI.org in our case, to deploy ng-workspace to our GitHub Pages gh-pages branch. See [here](https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line) for detailed instructions.
+It is used to enable the build engine, Travis-CI.org in our case, to deploy ng-workspace to our GitHub Pages gh-pages branch. See [here](https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line) for detailed instructions. 
+> Copy and paste the generated token in a safe temporary place; you will need it when configuring the `ng-workspace` repository in `Travis-CI`:
+
+![Set up GitHub Access Token](https://github.com/RodrigoMattosoSilveira/ng-workspace/blob/master/projects/living-style-guide/src/assets/github-token.png)
+
+### Configure Travis to build this repository
+Navigate to your `Travis-CI` [repositories](https://travis-ci.org/account/repositories) page and select ng-workspace:
+![Travis Repositores](https://github.com/RodrigoMattosoSilveira/ng-workspace/blob/master/projects/living-style-guide/src/assets/travis-repositores.png)
+
+Click on the button at the center bottom to see your left side rail refresh to include `ng-workspace`
+![Travis Repositores](https://github.com/RodrigoMattosoSilveira/ng-workspace/blob/master/projects/living-style-guide/src/assets/travis-repository.png)
+
+Create the `Github_Token` `repository variable` and paste the saved `GitHub Personal Access Token`:
+![Travis Repositores](https://github.com/RodrigoMattosoSilveira/ng-workspace/blob/master/projects/living-style-guide/src/assets/travis-github-access.png)
 
 
 
