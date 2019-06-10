@@ -10,7 +10,7 @@ In this article, I walk through the details of creating an `Agular Workspace` co
 * `ng` when referring to `Angular CLI`;
 
 I'll cover the following topics:
-* Create our `workspace`;
+* [Create our `workspace`](https://github.com/RodrigoMattosoSilveira/ng-workspace/wiki/Create-our-workspace);
 * Create our `library`;
 * Create our `lsg`;
 * Configure our `lsg` to use the standard `library` component;
