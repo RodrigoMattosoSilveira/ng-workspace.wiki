@@ -51,4 +51,11 @@ export class AppModule { }
 ````
 `projects/living-style-guide/src/app/app.component.html`
 
+## Serve lsg
+If you left LSG running, the two steps are not required.
+````bash
+ng build living-style-guide
+ng serve
+````
+
 ![lsg using standard component](https://github.com/RodrigoMattosoSilveira/ng-workspace/blob/master/projects/living-style-guide/src/assets/lsg-library-works.png)
