@@ -13,7 +13,7 @@ I'll cover the following topics:
 * [Create our `workspace`](https://github.com/RodrigoMattosoSilveira/ng-workspace/wiki/Create-our-workspace);
 * [Apply `library` standard component to `lsg`](https://github.com/RodrigoMattosoSilveira/ng-workspace/wiki/Apply-library-standard-component-to-lsg);
 * [Add a new `component` to our `library`](https://github.com/RodrigoMattosoSilveira/ng-workspace/wiki/Add-a-new-%60component-to-our-%60library);
-* Configure an external `Angular Application` to use our local `library's` components;
+* [Configure an external `Angular Application` to use our local `library's` components](https://github.com/RodrigoMattosoSilveira/ng-workspace/wiki/Configure-an-external-Angular-Application-to-use-our-local-library's-components);
 * Publish the library;
 * Configure an `application` to use the published `library's` components;
 * Deploy `lsg` to GitHub Pages;
