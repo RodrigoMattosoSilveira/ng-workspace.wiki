@@ -46,4 +46,4 @@ Add the `LibraryModule` to the `imports` array;
 </ul>
 <h1><ngl-library></ngl-library></h1>
 ````
-projects/living-style-guide/src/app/app.component.html
+> projects/living-style-guide/src/app/app.component.html
