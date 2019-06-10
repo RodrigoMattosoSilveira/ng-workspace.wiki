@@ -15,5 +15,5 @@ I'll cover the following topics:
 * [Add a new `component` to our `library`](https://github.com/RodrigoMattosoSilveira/ng-workspace/wiki/Add-a-new-%60component-to-our-%60library);
 * [Configure an external `Angular Application` to use our local `library's` components](https://github.com/RodrigoMattosoSilveira/ng-workspace/wiki/Configure-an-external-Angular-Application-to-use-our-local-library's-components);
 * [Publish library to npm registry](https://github.com/RodrigoMattosoSilveira/ng-workspace/wiki/Publish-library-to-npm-registry);
-* Configure an `application` to use the published `library's` components;
+* [Use our published library in our external application](https://github.com/RodrigoMattosoSilveira/ng-workspace/wiki/Use-our-published-library-in-our-external-application);
 * Deploy `lsg` to GitHub Pages;
