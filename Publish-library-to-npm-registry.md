@@ -65,3 +65,4 @@ npm publish ~/projects/ng-workspace/dist/library/ng-workspace-library-0.0.1.tgz
 Navigate to our npm landing page to see the package:
 
 ![NPM Published Package](https://github.com/RodrigoMattosoSilveira/ng-workspace/blob/master/projects/living-style-guide/src/assets/npm-package.png)
+
