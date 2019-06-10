@@ -103,3 +103,40 @@ ng new ng-workspace-helper
 ````
 
 ## Push the workspace to the repository (**SHA**: [**988843c**](https://github.com/RodrigoMattosoSilveira/ng-workspace-helper/commit/988843c81f80e4db9d0c49144553e08d7454b480))
+Navigate to the `~/projects/ng-workspace-helper` and link it to your repository;
+````bash
+cd ~/projects/ng-workspace-helper
+git remote add origin git@github.com:RodrigoMattosoSilveira/ng-workspace-helper.git
+git push -u origin master
+````
+## Change landing page (**SHA**: [**55f25bf**](https://github.com/RodrigoMattosoSilveira/ng-workspace-helper/commit/55f25bf3aa89697179a8214936fd73f06b3fb022))
+Refactor ng-workspace-helper landing page to be different than the LSG application
+````html
+<div style="text-align:center">
+  <h1>
+    Welcome to {{ title }}!
+  </h1>
+</div>
+````
+`~/projects/ng-workspace-helper/src/app/app.component.html`
+
+![Helper application landing page](https://github.com/RodrigoMattosoSilveira/ng-workspace/blob/master/projects/living-style-guide/src/assets/application-bare.png)
+
+## Install the library (**SHA**: [**a492753**](https://github.com/RodrigoMattosoSilveira/ng-workspace-helper/commit/a4927537996bb2c4c36c618da24feff70cd50d03))
+In order to use the `library` in our `helper application`, we use `npm install`, and then save the updated package.json file.
+````bash
+npm install ~/projects/ng-workspace/dist/library/library-0.0.1.tgz
+````
+
+Also, if you look in the `node_modules directory`, you will see a `library` directory for the `library`.
+````json
+  "dependencies": {
+    "...,
+    "library": "file:../ng-workspace/dist/library/library-0.0.1.tgz",
+    ...
+  },
+...
+````
+`~/projects/ng-workspace-helper/package.json`
+
+> Previously we could can just npm install the library’s dist directory instead of the package. This does not work anymore, leading to strange errors about 3rd party imports.
