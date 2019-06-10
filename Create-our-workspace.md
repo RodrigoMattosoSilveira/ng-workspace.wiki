@@ -1,5 +1,3 @@
-[Home](https://github.com/RodrigoMattosoSilveira/ng-workspace/wiki/Using-Angular-Workspaces)
-
 # Create our workspace
 This amounts to creating a GitHub repository, ng-workspace, creating the workspace with its `library` and `lsg`, and pushing each to the `repository`.
 ## Create a public GitHub repository
