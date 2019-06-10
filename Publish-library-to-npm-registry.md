@@ -25,7 +25,43 @@ When we create an Angular library there are always at least three package.json f
 ````
 `~/projects/ng-workspace/projects/library/package.json`
 
-Build and pack the library
+Read-me and License Files (**SHA**: [**5457c694**](https://github.com/RodrigoMattosoSilveira/ng-workspace/commit/5457c694af2aa65314e5dcdc0297ae79dfcb97b6))
+When we publish a package to npm, it looks for a README file in the root of the package. If it finds one, it uses that README as the front page for your package on npm. We will create a helper script called copy_files to copy the library’s READMEand LICENSE files before we pack the library. Then we will refactor the build_pack script to copy the files before it packs the library. 
+````json
+...,
+"scripts": {
+   ...
+    "build_lib": "ng build library",
+    "copy-license": "copy ./library/LICENSE ../dist/library",
+    "copy-readme": "copy ./library/README.md ../dist/library",
+    "copy-files": "npm run copy-license && copy-readme",
+    "pack_lib": "cd dist/library && npm run copy-files && npm pack",
+    "build_pack": "npm run build_lib && npm run pack_lib"
+ },
+...
+````
+`~/projects/ng-workspace/package.json`
+
+## Build and pack the library
+This time we should see the LICENSE and README files in the dist/library folder
 ````bash
 npm run build_pack
 ````
+Publish the library to NPM
+Prior to publishing your package, we have to login 
+````bash
+$ npm login
+Username: rodrigo.silveira
+Password:
+Email: (this IS public) r3850365@gmail.com
+Logged in as rodrigo.silveira on https://registry.npmjs.org/.
+rodrigosilveira@Rodrigos-MacBook-Air[~/projects/ng-workspace-helper]
+
+$ npm whoami
+rodrigo.silveira
+
+npm publish ~/projects/ng-workspace/dist/library/ng-workspace-library-0.0.1.tgz
+````
+Navigate to our npm landing page to see the package:
+
+![NPM Published Package](https://github.com/RodrigoMattosoSilveira/ng-workspace/blob/master/projects/living-style-guide/src/assets/npm-package.png)
