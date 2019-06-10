@@ -53,12 +53,21 @@ ng test library
 ````
 
 ## Create our lsg
-# Configure our `lsg` to use the standard `library` component
-# Add a new `component to our `library`
-# Configure our `lsg` to use the newly added `library` component
-# Configure an external `Angular Application` to use our local `library's` components
-# Publish the library
-# Configure an `application` to use the published `library's` components
-# Deploy `lsg` to GitHub Pages
+I named it `living-style-guide`; as a bonus, we also get a `living-style-guide-tester-e2e` project for end-to-end testing;
 
-https://github.com/RodrigoMattosoSilveira/ng-workspace/blob/master/projects/living-style-guide/src/assets/new_github_repository.png
+**SHA**: [**dc075a7**](https://github.com/RodrigoMattosoSilveira/ng-workspace/commit/dc075a750331698bf7e71a132224616cbf82b3e4)
+````bash
+ng generate application living-style-guide
+
+# Build the LSG
+ng build living-style-guide
+
+# Test the LSG (unit tests)
+ng test living-style-guide
+
+# Test the LSG (integration tests), use --port to avoid conflicts
+ng e2e --port 4201
+
+# Serve the library
+ng serve living-style-guide
+````
