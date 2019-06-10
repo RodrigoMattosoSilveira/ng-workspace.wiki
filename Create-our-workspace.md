@@ -72,3 +72,5 @@ ng e2e --port 4201
 ng serve living-style-guide
 ````
 Notice how ng angular.json,  has been updated to describe the projects.living-style-guide; refer to  [Angular Workspace Configuration](https://angular.io/guide/workspace-config#angular-workspace-configuration) for a detailed description of the root, sourceRoot, projectType, prefix, and architect attributes. 
+
+![lsg bare](https://github.com/RodrigoMattosoSilveira/ng-workspace/blob/master/projects/living-style-guide/src/assets/lsg-bare.png)
