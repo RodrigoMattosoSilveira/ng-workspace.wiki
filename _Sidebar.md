@@ -4,3 +4,4 @@
 [Apply new component](https://github.com/RodrigoMattosoSilveira/ng-workspace/wiki/Add-a-new-%60component-to-our-%60library)  
 [External Application](https://github.com/RodrigoMattosoSilveira/ng-workspace/wiki/Configure-an-external-Angular-Application-to-use-our-local-library's-components)  
 [Publish package to npm](https://github.com/RodrigoMattosoSilveira/ng-workspace/wiki/Publish-library-to-npm-registry)
+[Use published package](https://github.com/RodrigoMattosoSilveira/ng-workspace/wiki/Use-our-published-library-in-our-external-application)
