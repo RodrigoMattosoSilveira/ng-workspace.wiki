@@ -1,6 +1,6 @@
 Next, we will expand our `library` by adding a new `component` and showcase it in `lsg`
 
-## Generate a new library component (**SHA**: **33c5f19**9https://github.com/RodrigoMattosoSilveira/ng-workspace/commit/33c5f1995a2db0357e447d56a6eaa5c54eea5ca40)
+## Generate a new library component (**SHA**: [**33c5f19**9](https://github.com/RodrigoMattosoSilveira/ng-workspace/commit/33c5f1995a2db0357e447d56a6eaa5c54eea5ca40))
 Use the`ng` `--project` flag to generate the component in the `library` project:
 ````bash
 ng generate component cool --project=library
