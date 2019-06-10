@@ -50,3 +50,5 @@ export class AppModule { }
 <h1><ngl-library></ngl-library></h1>
 ````
 `projects/living-style-guide/src/app/app.component.html`
+
+![lsg using standard component](https://github.com/RodrigoMattosoSilveira/ng-workspace/blob/master/projects/living-style-guide/src/assets/lsg-library-works.png)
