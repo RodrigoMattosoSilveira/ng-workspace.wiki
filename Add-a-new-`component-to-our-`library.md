@@ -35,3 +35,28 @@ import { CoolComponent } from './cool/cool.component';
 })
 export class LibraryModule { }
 ````
+`projects\library\src\lib\library.module.ts`
+
+## Export the component for consumption (**SHA**: [**4ac6dc3**](https://github.com/RodrigoMattosoSilveira/ng-workspace/commit/33c5f1995a2db0357e447d56a6eaa5c54eea5ca4))
+Add the CoolComponent to the library module’s exports array; this prevents a template parse error: “ngl-cool" is not a known element when including the component in the living-style-guide. Our library.module.ts should now look like this:
+````typescript
+import { NgModule } from '@angular/core';
+
+import { LibraryComponent } from ‘./library.component';
+import { CoolComponent } from './cool/cool.component';
+
+@NgModule({
+    imports: [
+    ],
+    declarations: [
+        LibraryComponent,
+        CoolComponent
+    ],
+    exports: [
+        LibraryComponent,
+        CoolComponent
+    ]
+})
+export class LibraryModule { }
+````
+`projects\library\src\lib\library.module.ts`
