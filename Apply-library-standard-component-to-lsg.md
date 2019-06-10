@@ -21,6 +21,8 @@ import { LibraryModule } from 'library';
 })
 export class AppModule { }
 ````
+`projects/living-style-guide/src/app/app.module.ts; `
+
 Add the `LibraryModule` to the `imports` array;
 
 ## Display the default library component (**SHA**: [**759217b**](https://github.com/RodrigoMattosoSilveira/ng-workspace/commit/759217b6eb2869cbe66ad0e8366999c22a70b207))
@@ -46,4 +48,4 @@ Add the `LibraryModule` to the `imports` array;
 </ul>
 <h1><ngl-library></ngl-library></h1>
 ````
-> projects/living-style-guide/src/app/app.component.html
+`projects/living-style-guide/src/app/app.component.html`
