@@ -1,6 +1,8 @@
 `Libraries` arse built to be used in multiple applications. Let's use our default library component, `ngl-library`, in our`lsg` application. This is done by importing the `library module` into `lsg` and showing it's default component the `lsg` main page.
 
 ## Import the library module (**SHA**: [**7d01b03**](https://github.com/RodrigoMattosoSilveira/ng-workspace/commit/7d01b03f0d30a495e570ab599bf3eda44821dd370)
+Add the `LibraryModule` to the `imports` array;
+
 ````typescript
 import { BrowserModule } from '@angular/platform-browser';
 import { NgModule } from '@angular/core';
@@ -23,7 +25,6 @@ export class AppModule { }
 ````
 `projects/living-style-guide/src/app/app.module.ts; `
 
-Add the `LibraryModule` to the `imports` array;
 
 ## Display the default library component (**SHA**: [**759217b**](https://github.com/RodrigoMattosoSilveira/ng-workspace/commit/759217b6eb2869cbe66ad0e8366999c22a70b207))
 ````html
