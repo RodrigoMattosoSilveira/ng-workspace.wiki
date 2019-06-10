@@ -39,3 +39,5 @@ import { AppComponent } from './app.component';
 export class AppModule { }
 ````
 `~/projects/ng-workspace-helper/src/app/app.module.ts`
+
+![Helper application landing page w/ published cool component](https://github.com/RodrigoMattosoSilveira/ng-workspace/blob/master/projects/living-style-guide/src/assets/application-published.png)
