@@ -21,7 +21,7 @@ I'll cover the following topics:
 * Configure an `application` to use the published `library's` components;
 * Deploy `lsg` to GitHub Pages;
 
-# Create our `workspace`
+# Create our workspace
 This amounts to creating a GitHub repository, ng-workspace, creating the workspace with its `library` and `lsg`, and pushing each to the `repository`.
 ## Create a public GitHub repository
 Create an empty GitHub repository, I called it ng-workspace, including:
@@ -54,7 +54,7 @@ README.md
 tsconfig.json
 tslint.json
 ```` 
-Notice the `angular.jsonfile` in the project’s root folder; it provides workspace-wide and project-specific configuration defaults for build and development tools provided by the Angular CLI. Path values given in the configuration are relative to the root workspace folder. See the [Angular Workspace Configuration](https://angular.io/guide/workspace-config#angular-workspace-configuration) its technical specification and usage.
+Notice the `angular.jsonfile` in the project’s root folder; it provides workspace-wide and project-specific configuration defaults for build and development tools provided by `ng`. Path values given in the configuration are relative to the `root workspace` folder. See the [Angular Workspace Configuration](https://angular.io/guide/workspace-config#angular-workspace-configuration) its technical specification and usage.
 
 Push the workspace to the repository (**SHA**: [**5737398**](https://github.com/RodrigoMattosoSilveira/ng-workspace/commit/5737e98f694686eaaae9c220ffefc5249ad8f188)) 
 ````bash
@@ -63,8 +63,19 @@ git remote add origin https://github.com/RodrigoMattosoSilveira/ng-workspace.git
 git push -u origin master
 ````
 
-## Create our `library`
-## Create our `lsg`
+## Create our library
+I named it `library` and used `ngl` as a prefix ((**SHA**: [**ddef33e**](https://github.com/RodrigoMattosoSilveira/ng-workspace/commit/ddef33e698ad1df6a81015d004b82b0db3d2dadc))
+````bash
+ng generate library library --prefix=ngl
+
+# build the library
+ng build library
+
+# Test the library
+ng test library
+````
+
+## Create our lsg
 # Configure our `lsg` to use the standard `library` component
 # Add a new `component to our `library`
 # Configure our `lsg` to use the newly added `library` component
