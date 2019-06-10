@@ -1,0 +1,3 @@
+## Pack the library (**SHA**: [**09e52cd**](https://github.com/RodrigoMattosoSilveira/ng-workspace/commit/09e52cd0920b606678be72e0e75fe7ac4f7c42b6))
+
+Packaging our library means taking the generated distribution files and creating a single tgz file that we can share either manually or on npm; we will use a mechanism to install a local library, leaving the publish to npm step for a subsequence section further ahead in the document.
