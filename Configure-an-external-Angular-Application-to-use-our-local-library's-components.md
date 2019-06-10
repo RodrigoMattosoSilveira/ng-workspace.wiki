@@ -175,6 +175,6 @@ And now just like we did in the LSG we can use the ngl-cool component, as seen o
 </div>
 <h1 style="text-align:center"><ngl-cool></ngl-cool></h1>
 ````
-> ~/projects/ng-workspace-helper/src/app/app.component.html
+`~/projects/ng-workspace-helper/src/app/app.component.html`
 
 ![Helper application landing page w/ cool component](https://github.com/RodrigoMattosoSilveira/ng-workspace/blob/master/projects/living-style-guide/src/assets/application-cool.png)
