@@ -12,7 +12,7 @@ In this article, I walk through the details of creating an `Agular Workspace` co
 I'll cover the following topics:
 * [Create our `workspace`](https://github.com/RodrigoMattosoSilveira/ng-workspace/wiki/Create-our-workspace);
 * [Apply `library` standard component to `lsg`](https://github.com/RodrigoMattosoSilveira/ng-workspace/wiki/Apply-library-standard-component-to-lsg);
-* Add a new `component to our `library`;
+* Add a new `component` to our `library`;
 * Configure our `lsg` to use the newly added `library` component;
 * Configure an external `Angular Application` to use our local `library's` components;
 * Publish the library;
