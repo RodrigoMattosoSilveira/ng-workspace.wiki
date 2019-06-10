@@ -31,7 +31,7 @@ README.md
 tsconfig.json
 tslint.json
 ```` 
-Notice the `angular.jsonfile` in the project’s root folder; it provides workspace-wide and project-specific configuration defaults for build and development tools provided by `ng`. Path values given in the configuration are relative to the `root workspace` folder. See the [Angular Workspace Configuration](https://angular.io/guide/workspace-config#angular-workspace-configuration) its technical specification and usage.
+Notice how ng angular.json,  has been updated to describe the projects.library; refer to  [Angular Workspace Configuration](https://angular.io/guide/workspace-config#angular-workspace-configuration) for a detailed description of the root, sourceRoot, projectType, prefix, and architect attributes. 
 
 Push the workspace to the repository (**SHA**: [**5737398**](https://github.com/RodrigoMattosoSilveira/ng-workspace/commit/5737e98f694686eaaae9c220ffefc5249ad8f188)) 
 ````bash
@@ -71,3 +71,4 @@ ng e2e --port 4201
 # Serve the library
 ng serve living-style-guide
 ````
+Notice how ng angular.json,  has been updated to describe the projects.living-style-guide; refer to  [Angular Workspace Configuration](https://angular.io/guide/workspace-config#angular-workspace-configuration) for a detailed description of the root, sourceRoot, projectType, prefix, and architect attributes. 
