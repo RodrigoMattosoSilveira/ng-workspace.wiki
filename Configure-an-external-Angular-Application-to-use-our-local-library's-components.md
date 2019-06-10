@@ -140,3 +140,28 @@ Also, if you look in the `node_modules directory`, you will see a `library` dire
 `~/projects/ng-workspace-helper/package.json`
 
 > Previously we could can just npm install the library’s dist directory instead of the package. This does not work anymore, leading to strange errors about 3rd party imports.
+
+Import the library (**SHA**: [**be3551ea**](https://github.com/RodrigoMattosoSilveira/ng-workspace-helper/commit/be3551eaff3fdedcbde6c75cd9fa983ec049fca8))
+````typescript
+import { BrowserModule } from '@angular/platform-browser';
+import { NgModule } from '@angular/core';
+
+import { LibraryModule } from 'library';
+
+import { AppComponent } from './app.component';
+
+@NgModule({
+  declarations: [
+    AppComponent
+  ],
+  imports: [
+    BrowserModule,
+    LibraryModule
+  ],
+  providers: [],
+  bootstrap: [AppComponent]
+})
+export class AppModule { }
+````
+`~/projects/ng-workspace-helper/src/app/app.module.ts`
+
