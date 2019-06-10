@@ -165,3 +165,16 @@ export class AppModule { }
 ````
 `~/projects/ng-workspace-helper/src/app/app.module.ts`
 
+Configure the helper application to use the library component (**SHA**: [**92d3b4a7**](https://github.com/RodrigoMattosoSilveira/ng-workspace-helper/commit/92d3b4a7bb5d04a8abb94a8e58144ffdd609e155))
+And now just like we did in the LSG we can use the ngl-cool component, as seen on loc #6:
+```html
+<div style="text-align:center">
+  <h1>
+    Welcome to {{ title }}!
+  </h1>
+</div>
+<h1 style="text-align:center"><ngl-cool></ngl-cool></h1>
+````
+> ~/projects/ng-workspace-helper/src/app/app.component.html
+
+![Helper application landing page w/ cool component](https://github.com/RodrigoMattosoSilveira/ng-workspace/blob/master/projects/living-style-guide/src/assets/application-cool.png)
