@@ -88,3 +88,18 @@ npm notice total files:   29
 npm notice
 library-0.0.1.tgz
 ````
+
+## Create a public GitHub repository for the `application`
+Create an empty GitHub repository, I called it ng-workspace-helper, including:
+* NO .gitignore;
+* NO License;
+* NO README; 
+
+## Create an external application
+Navigate to a folder outside the `workspace`; its parent directory, `~/projects` in my case, is a good choice. Then use `ng new workspace` as a sibling to our existing ~/projects/ng-workspace workspace
+````bash
+cd ~/projects
+ng new ng-workspace-helper
+````
+
+## Push the workspace to the repository (**SHA**: [**988843c**](https://github.com/RodrigoMattosoSilveira/ng-workspace-helper/commit/988843c81f80e4db9d0c49144553e08d7454b480))
