@@ -26,7 +26,7 @@ When we create an Angular library there are always at least three package.json f
 `~/projects/ng-workspace/projects/library/package.json`
 
 Read-me and License Files (**SHA**: [**5457c694**](https://github.com/RodrigoMattosoSilveira/ng-workspace/commit/5457c694af2aa65314e5dcdc0297ae79dfcb97b6))
-When we publish a package to npm, it looks for a README file in the root of the package. If it finds one, it uses that README as the front page for your package on npm. We will create a helper script called copy_files to copy the library’s READMEand LICENSE files before we pack the library. Then we will refactor the build_pack script to copy the files before it packs the library. 
+When we publish a package to npm, it looks for a README file in the root of the package. If it finds one, it uses that README as the front page for your package on npm. We will create a helper script called copy_files to copy the library’s README and LICENSE files before we pack the library. Then we will refactor the build_pack script to copy the files before it packs the library. 
 ````json
 ...,
 "scripts": {
